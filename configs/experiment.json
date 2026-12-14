@@ -1,0 +1,20 @@
+{
+  "split_seed": 2026,
+  "training_seeds": [42, 43, 44, 45, 46],
+  "main_inference_seed": 42,
+  "fashion_train_n": 50000,
+  "fashion_reserved_n": 10000,
+  "fashion_test_n": 10000,
+  "credit_train_n": 18000,
+  "credit_reserved_n": 6000,
+  "credit_test_n": 6000,
+  "primary_metric": {"FashionMNIST": "Macro-F1", "Credit": "AP"},
+  "logistic": {"loss": "log_loss", "alpha": 0.0001, "max_iter": 50, "tol": 0.001, "early_stopping": true, "n_iter_no_change": 4, "validation_fraction": 0.1, "average": true},
+  "mlp": {"hidden_layer_sizes": [64], "activation": "relu", "solver": "adam", "alpha": 0.0005, "batch_size": 256, "learning_rate_init": 0.001, "max_iter": 18, "early_stopping": true, "n_iter_no_change": 4, "validation_fraction": 0.1},
+  "bootstrap_repeats_single_metric": 1000,
+  "bootstrap_and_randomization_repeats_paired": 999,
+  "fixed_pool_subsamples_per_n": 200,
+  "prevalence_sample_n": 5000,
+  "power_simulations_per_n": 20000,
+  "ap_precision_resamples_per_n": 500
+}
